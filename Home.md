@@ -8,7 +8,7 @@ Platformer Game Demo soon to be released on itch that I created while working at
 
 
 ## Android Mobile Application
-I participated in a project where I collaborated with a local business to design a mobile application that fit their needs. (https://github.com/ProgramKid1212/github-portfolio/wiki/Mobile-Application)
+[I participated in a project where I collaborated with a local business to design a mobile application that fit their needs.] (https://github.com/ProgramKid1212/github-portfolio/wiki/Mobile-Application)
 
 ### Profile Page
 ###### The app had a profile creation and sign in process that allowed users to store their data in the Firebase backend.
