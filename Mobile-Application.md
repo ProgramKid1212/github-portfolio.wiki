@@ -1,3 +1,6 @@
+# Android Mobile Application
+I participated in a project in collaboration with a local business to design a mobile application that fit their needs.
+
 ## Profile Page
 ###### The app had a profile creation and sign in process that allowed users to store their data in the Firebase backend.
 
