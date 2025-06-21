@@ -8,6 +8,8 @@ Blueprint scripting is a low-code method of
 ![image](https://github.com/user-attachments/assets/28401708-3968-47e2-865a-a1988ebd739b)
 Level streaming is a technique used to load assets into memory when the game requests them, instead of all at once at startup. It can be compared to lazy loading content on a website. 
 
+Instead of loading all assets in the game into memory at startup, when only load the assets that are used by the player in the level that they are currently in. This removes the redundancy of needing to reserve memory for assets that aren't being used. When the player enters the next level, the assets for that level are loaded and the assets from the previous level are de-loaded.
+
 ## Object Pooling
 ![image](https://github.com/user-attachments/assets/1acf70d8-14a1-4def-92fd-80929f8090d4)
 
