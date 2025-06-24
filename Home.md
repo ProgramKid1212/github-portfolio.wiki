@@ -1,8 +1,8 @@
 # Welcome to Ryan Kok's Portfolio!
-This is my portfolio showcasing my many projects over the years!
+This is my portfolio showcasing my many projects over the years! Click on the headings to see more details.
 
 ## [Video Game Application](https://github.com/ProgramKid1212/github-portfolio/wiki/Video-Game-Application)
-Platformer Game Demo soon to be released on itch that I created while working at Toxyn Games: 
+
 
 ![image](https://github.com/user-attachments/assets/0e736f29-693e-4011-a692-ec145cc865cb)
 
