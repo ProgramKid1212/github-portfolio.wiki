@@ -7,7 +7,7 @@ This is my portfolio showcasing my many projects over the years! Click on the he
 ![image](https://github.com/user-attachments/assets/0e736f29-693e-4011-a692-ec145cc865cb)
 
 
-## [Android Mobile Application created in collaboration with a local business to fit their needs.](https://github.com/ProgramKid1212/github-portfolio/wiki/Mobile-Application)
+## [Android Mobile Application](https://github.com/ProgramKid1212/github-portfolio/wiki/Mobile-Application)
 
 <img src="https://i.imgur.com/a6zofjf.png" alt="Profile Page" />
 
